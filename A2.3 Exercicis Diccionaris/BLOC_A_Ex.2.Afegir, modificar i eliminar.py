@@ -9,7 +9,7 @@ cotxe = {
 cotxe["color"] = "vermell"
 cotxe.pop("model")
 
-print(cotxe.get("model", resposta_p_defecte))
+print(cotxe.get("model", ))
 print(cotxe["color"])
 
 
